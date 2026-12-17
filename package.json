@@ -1,0 +1,22 @@
+{
+  "name": "boblox",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node --env-file=.env server.js",
+    "build": "vite build",
+    "start": "node --env-file=.env server.js"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "latest",
+    "vite": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "lucide-react": "latest",
+    "express": "latest",
+    "ws": "latest",
+    "three": "latest"
+  },
+  "devDependencies": {}
+}
